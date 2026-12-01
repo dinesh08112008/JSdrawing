@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS Drawing Application</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app-container">
+        <header>
+            <h1>JavaScript Drawing Studio</h1>
+        </header>
+
+        <!-- Toolbar Controls -->
+        <div class="toolbar">
+            <!-- Shape & Tool Selection -->
+            <div class="tool-group">
+                <label>Tools & Shapes:</label>
+                <button class="tool-btn active" data-tool="brush">Brush</button>
+                <button class="tool-btn" data-tool="line">Line</button>
+                <button class="tool-btn" data-tool="rectangle">Rectangle</button>
+                <button class="tool-btn" data-tool="circle">Circle</button>
+                <button class="tool-btn" data-tool="eraser">Eraser</button>
+            </div>
+
+            <!-- Color Picker -->
+            <div class="tool-group">
+                <label for="colorPicker">Color:</label>
+                <input type="color" id="colorPicker" value="#000000">
+            </div>
+
+            <!-- Line Width -->
+            <div class="tool-group">
+                <label for="lineWidth">Width: <span id="widthValue">5</span>px</label>
+                <input type="range" id="lineWidth" min="1" max="50" value="5">
+            </div>
+
+            <!-- Clear Action -->
+            <div class="tool-group">
+                <button id="clearBtn" class="danger-btn">Clear Canvas</button>
+            </div>
+        </div>
+
+        <!-- Drawing Canvas Area -->
+        <div class="canvas-wrapper">
+            <canvas id="drawingCanvas" width="900" height="550"></canvas>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
